@@ -2,7 +2,7 @@
 
 Este repositório contém os exercícios e manifestos desenvolvidos durante o **Day 2** do treinamento Descomplicando Kubernetes da [LINUXtips](https://www.linuxtips.io/).
 
-## 🧠 O que foi aprendido
+## 🧠 O que foi aprendi
 Nesta etapa, o foco foi entender a unidade fundamental do Kubernetes: o **Pod**. Os principais conceitos explorados foram:
 - **Criação de Pods:** Diferença entre comandos imperativos (`kubectl run`) e declarativos (`kubectl apply -f`).
 - **Multi-container Pods:** Como rodar mais de um container no mesmo Pod e como eles compartilham a rede (`localhost`) e volumes.
