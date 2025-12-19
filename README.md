@@ -29,5 +29,5 @@ Como desafio extra, o manifesto original do Pod foi otimizado para seguir padrõ
    ```
 3. Aplique o manifesto do Pod:
    ```bash
-   kubectl apply -f pod-limitado.yaml
+   kubectl apply -f pod.yaml
    ```
