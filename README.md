@@ -23,10 +23,6 @@ Como desafio extra, o manifesto original do Pod foi otimizado para seguir padrõ
 
 ## 🛠️ Como rodar os manifestos
 1. Certifique-se de ter um cluster [Kind](https://kind.sigs.k8s.io/) rodando.
-2. Aplique a PriorityClass:
-   ```bash
-   kubectl apply -f high-priority.yaml
-   ```
 3. Aplique o manifesto do Pod:
    ```bash
    kubectl apply -f pod.yaml
