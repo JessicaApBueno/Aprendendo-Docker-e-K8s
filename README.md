@@ -14,10 +14,10 @@ Nesta etapa, o foco foi entender a unidade fundamental do Kubernetes: o **Pod**.
 Como desafio extra, o manifesto original do Pod foi otimizado para seguir padrões de produção, garantindo maior resiliência e disponibilidade.
 
 ### Implementações Realizadas:
+
+
 - **Liveness Probe:** Configurada para verificar a saúde da aplicação. Se o container travar, o Kubernetes o reiniciará automaticamente.
 - **Readiness Probe:** Adicionada para garantir que o tráfego só seja enviado ao container quando ele estiver totalmente pronto para responder.
-- **PriorityClass:** Criação de uma classe de prioridade para garantir que este Pod seja priorizado pelo Scheduler em cenários de escassez de recursos no cluster.
-- **Políticas de Segurança:** Ajustes básicos de `securityContext`.
 
 ---
 
