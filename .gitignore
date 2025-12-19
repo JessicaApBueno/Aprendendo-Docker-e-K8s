@@ -1,0 +1,22 @@
+# --- Kubernetes & Docker ---
+# NUNCA subas as tuas credenciais de acesso ao cluster
+.kube/
+config
+*.kubeconfig
+
+# --- Editores e Sistema ---
+# Ficheiros do VS Code
+.vscode/
+*.code-workspace
+
+# Ficheiros temporários do Linux/Sistema
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
+
+# --- Logs e Binários ---
+*.log
+kind
+kubectl

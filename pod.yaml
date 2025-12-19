@@ -1,0 +1,42 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: nath
+  labels:
+    run: nath
+    service: webserver
+spec:
+  securityContext:
+    runAsNonRoot: true
+  containers:
+  - image: nginx 
+    name: webserver
+    volumeMounts:
+    - mountPath: /nath
+      name: primeiro-emptydir
+    resources:
+      limits:
+        cpu: "0.5"
+        memory: "128Mi"
+      requests:
+        cpu: "0.3"
+        memory: "64Mi"
+    # liveness - Verifica se a aplicação ainda está funcionando.
+    livenessProbe:
+      httpGet:
+        path: /
+        port: 80
+      initialDelaySeconds: 10
+      periodSeconds: 15
+    # readiness - Verifica se a aplicação está pronta para aceitar tráfego.
+    readinessProbe:
+      httpGet:
+        path: /
+        port: 80
+      initialDelaySeconds: 5
+  dnsPolicy: ClusterFirst
+  restartPolicy: Always
+  volumes: 
+  - name: primeiro-emptydir
+    emptyDir:
+      sizeLimit: 128Mi
